@@ -1,0 +1,6 @@
+{
+  "name": "سجل الديون الذكي",
+  "description": "تطبيق ذكي لإدارة ديون الزبائن باللغة العربية واللهجة العراقية مع الإدخال الصوتي وتذكيرات واتساب والنسخ الاحتياطي السحابي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

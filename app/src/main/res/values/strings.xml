@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">سجل الديون الذكي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_reminders">تذكير جماعي</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="voice_assistant_title">المساعد الصوتي</string>
+    <string name="voice_hint">احچي باللهجة العراقية مثل: سجل على أبو علي 50 ألف دين</string>
+    <string name="ai_firebase_notice">ملاحظة: ميزات الذكاء الاصطناعي التوليدي (Gemini) تتطلب تفعيل Firebase، وتعمل حالياً باستجابات تجريبية محلية.</string>
+    <string name="add_customer">إضافة زبون</string>
+    <string name="edit_customer">تعديل الزبون</string>
+    <string name="record_debt">تسجيل دين</string>
+    <string name="record_payment">تسديد دفعة</string>
+    <string name="send_whatsapp">إرسال واتساب</string>
+    <string name="send_all">إرسال للجميع</string>
+    <string name="currency_iqd">د.ع</string>
+    <string name="currency_usd">$</string>
+    <string name="pin_lock_title">التطبيق مقفل</string>
+    <string name="pin_lock_subtitle">أدخل رمز PIN أو استخدم البصمة للمتابعة</string>
+    <string name="empty_ledger_title">لا يوجد زبائن مسجلون بعد</string>
+    <string name="empty_ledger_subtitle">أضف أول زبون يدوياً أو استخدم المايكروفون العائم للتسجيل بالصوت فوراً</string>
+</resources>
